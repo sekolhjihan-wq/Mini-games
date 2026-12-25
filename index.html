@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <title>Dodge It! - Pixel Cat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-wrapper">
+
+    <header class="topbar">
+      <div class="logo">🐱 DODGE IT!</div>
+      <button id="soundBtn" class="sound-btn">🔊 SOUND ON</button>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">✦ PIXEL ARCADE COLLECTION ✦</p>
+      <h1>DODGE <span>IT!</span></h1>
+      <p class="subtitle">Keep moving. Don't get caught.</p>
+    </section>
+
+    <section class="scoreboard">
+      <div class="score-box">
+        <span>SCORE</span>
+        <strong id="score">0000</strong>
+      </div>
+
+      <div class="score-box">
+        <span>BEST</span>
+        <strong id="best">0000</strong>
+      </div>
+
+      <div class="score-box">
+        <span>TIME</span>
+        <strong id="time">00:00</strong>
+      </div>
+    </section>
+
+    <main class="game-container">
+      <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+      <div id="startScreen" class="overlay">
+        <div class="popup">
+          <div class="cat-icon">🐱</div>
+          <p class="mini-label">READY PLAYER ONE?</p>
+          <h2>Let's Play!</h2>
+          <p>Help Pixel Cat dodge all the obstacles!</p>
+          <button id="startBtn" class="main-btn">START GAME ▶</button>
+          <small>Use arrow keys or touch controls</small>
+        </div>
+      </div>
+
+      <div id="gameOverScreen" class="overlay hidden">
+        <div class="popup">
+          <div class="cat-icon">😿</div>
+          <p class="mini-label">GAME OVER</p>
+          <h2>Oops!</h2>
+          <p>Your score: <strong id="finalScore">0</strong></p>
+          <button id="restartBtn" class="main-btn">TRY AGAIN ↻</button>
+        </div>
+      </div>
+
+      <div id="giftScreen" class="overlay hidden">
+        <div class="popup gift-popup">
+          <div class="cat-icon">🎁</div>
+          <p class="mini-label">SECRET UNLOCKED!</p>
+          <h2>You Did It!</h2>
+          <p>You are officially a Dodge It champion!</p>
+          <div class="gift-message">
+            <span>💙 A LITTLE SURPRISE 💙</span>
+            <p>You're someone worth celebrating. Keep collecting happy moments!</p>
+          </div>
+          <button id="giftRestartBtn" class="main-btn">PLAY AGAIN ↻</button>
+        </div>
+      </div>
+    </main>
+
+    <section class="controls">
+      <div class="control-info">
+        <span>HOW TO PLAY</span>
+        <p>Dodge the falling obstacles and survive as long as you can!</p>
+      </div>
+
+      <div class="mobile-controls">
+        <button class="direction up" data-dir="up">▲</button>
+        <div class="middle-controls">
+          <button class="direction" data-dir="left">◀</button>
+          <button class="direction" data-dir="down">▼</button>
+          <button class="direction" data-dir="right">▶</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>MADE WITH 💙 FOR YOU</p>
+      <span>© DODGE IT! PIXEL ARCADE</span>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
